@@ -487,3 +487,344 @@ footer {
   color: var(--secondary);
   font-size: 13px;
 }
+
+
+/* ==============================
+   Responsive Design — Tablet
+   601px to 1024px
+============================== */
+
+@media screen and (max-width: 1024px) {
+
+  .container {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 40px;
+  }
+
+  header {
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+
+  nav {
+    gap: 28px;
+  }
+
+  nav a {
+    font-size: 24px;
+  }
+
+  .projects-grid {
+    column-gap: 30px;
+    row-gap: 40px;
+  }
+
+  .analysis-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 25px;
+  }
+
+  .contact-section .analysis-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .writing-heading {
+    font-size: 64px;
+  }
+
+  .writing-entry a {
+    max-width: 80%;
+  }
+
+  main {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+}
+
+/* ==============================
+   Responsive Design — Mobile
+   Up to 600px
+============================== */
+
+@media screen and (max-width: 600px) {
+
+  /* Global Layout */
+
+  body {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 22px;
+  }
+
+  /* Navigation */
+
+  header {
+    padding-top: 25px;
+    padding-bottom: 35px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 22px;
+    row-gap: 12px;
+  }
+
+  nav a {
+    font-size: 19px;
+  }
+
+  /* Typography */
+
+  h1 {
+    font-size: 24px;
+    margin-bottom: 18px;
+  }
+
+  h2 {
+    font-size: 18px;
+    gap: 15px;
+    margin-top: 26px;
+    margin-bottom: 16px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  p {
+    margin-bottom: 18px;
+  }
+
+  /* Introduction */
+
+  .profile-photo {
+    width: 110px;
+    height: 135px;
+    margin: 0 0 15px 18px;
+  }
+
+  /* Economic Research — Homepage */
+
+  .research-intro {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .research-entry {
+    margin-bottom: 24px;
+  }
+
+  .research-entry h3 {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  .research-authors {
+    font-size: 14px;
+  }
+
+  .research-description {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .research-links {
+    font-size: 15px;
+  }
+
+  /* Work & Projects */
+
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 32px;
+    margin-top: 24px;
+  }
+
+  .project-tile img {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .project-tile h3 {
+    font-size: 17px;
+  }
+
+  .project-tile p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #666666;
+  }
+
+  /* Research Page */
+
+  .research-page > p {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .project-list {
+    gap: 16px;
+  }
+
+  .research-card {
+    padding: 16px;
+  }
+
+  .research-card .project-content h3 {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .research-card .research-authors {
+    font-size: 14px;
+  }
+
+  .research-card .project-date {
+    font-size: 13px;
+  }
+
+  .research-card .project-description {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .project-links a {
+    font-size: 15px;
+  }
+
+  /* Writing Page */
+
+  .writing-heading {
+    font-size: 48px;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+  }
+
+  .writing-list {
+    gap: 20px;
+  }
+
+  .writing-entry {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 16px;
+  }
+
+  .writing-entry a {
+    width: 100%;
+    max-width: 100%;
+    line-height: 1.5;
+  }
+
+  .writing-dots {
+    display: none;
+  }
+
+  .writing-entry time,
+  .writing-date {
+    min-width: 0;
+    font-size: 13px;
+    color: var(--secondary);
+    text-align: left;
+  }
+
+  .writing-date:empty {
+    display: none;
+  }
+
+  /* Case Studies & Policy Analysis */
+
+  .analysis-section p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .analysis-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 8px;
+  }
+
+  .analysis-column {
+    gap: 8px;
+  }
+
+  .analysis-column a {
+    font-size: 16px;
+  }
+
+  /* Contact — Say Hi! */
+
+  .contact-section {
+    margin-top: 28px;
+    margin-bottom: 30px;
+  }
+
+  .contact-section .analysis-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+
+  .contact-links {
+    gap: 12px;
+  }
+
+  /* Footer */
+
+  footer {
+    margin-top: 35px;
+    padding: 20px 0 25px;
+    font-size: 12px;
+  }
+
+}
+
+/* ==============================
+   Responsive Design — Small Mobile
+   Up to 360px
+============================== */
+
+@media screen and (max-width: 360px) {
+
+  .container {
+    padding: 0 16px;
+  }
+
+  nav {
+    column-gap: 16px;
+    row-gap: 10px;
+  }
+
+  nav a {
+    font-size: 17px;
+  }
+
+  .writing-heading {
+    font-size: 42px;
+  }
+
+  .profile-photo {
+    width: 90px;
+    height: 110px;
+    margin-left: 12px;
+  }
+
+  .research-card {
+    padding: 14px;
+  }
+
+}
